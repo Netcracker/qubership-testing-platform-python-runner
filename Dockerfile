@@ -18,7 +18,7 @@ RUN echo "https://dl-cdn.alpinelinux.org/alpine/v3.22/community/" >/etc/apk/repo
         build-base=0.5-r3 \
         python3-dev=3.12.16-r0 \
         musl-dev=1.2.5-r13 \
-        libffi-dev=3.8.2-r0 \
+        libffi-dev=3.8.3-r0 \
         py3-requests=2.33.1-r0 \
         py3-urllib3=1.26.20-r1 \
         py3-certifi=2026.10.23-r0 && \
